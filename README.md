@@ -7,7 +7,7 @@
 </div>-->
 
 <!-- WEATHER:START -->
-🌤 Good Afternoon from **Shiraz** — **11°C**, ☀️ Clear · 💨 15 km/h (SSE)
+☀️ Good Morning from **Shiraz** — **-1°C**, 🌤 Mostly clear · 💨 10 km/h (N)
 <!-- WEATHER:END -->
 
 
