@@ -7,7 +7,7 @@
 </div>-->
 
 <!-- WEATHER:START -->
-🌆 Good Evening from **Shiraz** — **2°C**, 🌤 Mostly clear · 💨 11 km/h (NNW)
+🌙 Night Owl Mode from **Shiraz** — **0°C**, 🌤 Mostly clear · 💨 14 km/h (NNW)
 <!-- WEATHER:END -->
 
 
