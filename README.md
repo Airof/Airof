@@ -7,7 +7,7 @@
 </div>-->
 
 <!-- WEATHER:START -->
-🌙 Night Owl Mode from **Shiraz** — **0°C**, 🌤 Mostly clear · 💨 14 km/h (NNW)
+🌙 Night Owl Mode from **Shiraz** — **-1°C**, ☀️ Clear · 💨 11 km/h (NNW)
 <!-- WEATHER:END -->
 
 
