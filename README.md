@@ -7,7 +7,7 @@
 </div>-->
 
 <!-- WEATHER:START -->
-🌙 Night Owl Mode from **Shiraz** — **2°C**, ☁️ Overcast · 💨 9 km/h (N)
+☀️ Good Morning from **Shiraz** — **8°C**, ☁️ Overcast · 💨 11 km/h (SSW)
 <!-- WEATHER:END -->
 
 
